@@ -1,10 +1,9 @@
 # Digital Logic Number System & Two's Complement Converter
 
-**Name:** Camille Navarez  
-**Course:** Programming Logic and Design  
-**Project:** Individual Final Project
+**Camille Navarez** 
+**Individual Final Project**
 
-## About the Project
+
 
 This project is a simple Java console program that converts numbers between Binary, Octal, Decimal, and Hexadecimal. It also includes a Two's Complement converter and an overflow checker for 8-bit and 16-bit signed numbers.
 
@@ -84,19 +83,28 @@ These are some sample values that can be used to check the program:
 5. Enter your chosen number system, value, and bit width.
 
 ## AI Disclosure
+AI tools were used as assistance during the development of this project for understanding Java concepts, organizing code, explaining formulas, and troubleshooting programming errors. 
 
-I used AI as a learning and assistance tool while developing this project. It helped me understand some Java concepts, organize parts of the code, and fix programming errors. I also used it as a guide in understanding the formulas and calculations.
+- AI was used to assist in drafting the initial Java code, especially in parts that required more complex logic and implementation.
 
-I am responsible for reviewing the code, testing the program, and understanding how it works so I can explain it during the project defense.
+- AI helped explain how `BigInteger` works and how it can be used to handle number conversions involving large integer values.
 
-## Repository Contents
+- AI provided guidance in developing the conversion process between Binary, Octal, Decimal, and Hexadecimal, including the proper use of Java methods for different number bases.
 
-```text
-DigitalLogicNumberSystemConverter/
-│
-├── Main.java
-├── NumberSystemConverter.java
-└── README.md
-```
+- AI assisted in understanding and implementing the Two's Complement process, particularly in converting negative decimal values into their corresponding binary representations.
 
-**GitHub Repository:** [Paste your repository link here]
+- AI helped with applying the mathematical formulas for signed 8-bit and 16-bit integer ranges and implementing the overflow checker.
+
+- AI was used to improve the code structure by suggesting how to organize the model and driver classes, constructors, private attributes, getters, setters, and computational methods.
+
+- AI assisted in developing the parametric sweep logic, including generating values using an array and displaying them in an organized table using `System.out.printf()`.
+
+- AI provided suggestions for input validation, handling invalid number formats, and improving how the program responds to incorrect user entries.
+
+- AI was also used during debugging to identify possible errors, explain their causes, and suggest ways to correct them.
+
+- AI assisted in improving the readability and organization of the source code, as well as drafting and refining the README documentation.
+
+AI was used as a development and learning aid throughout the project. Its suggestions were references for understanding and improving the implementation, while the final program should be reviewed, tested, and understood before submission.
+
+
