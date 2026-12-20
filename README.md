@@ -76,24 +76,22 @@ These are some sample values that can be used to check the program:
 ## AI Disclosure
 AI tools were used as assistance during the development of this project for understanding Java concepts, organizing code, explaining formulas, and troubleshooting programming errors. 
 
-- AI was used to assist in drafting the initial Java code, especially in parts that required more complex logic and implementation.
+-Guidance in designing the NumberSystemConverter.java class, particularly in establishing its attributes, constructors, accessors, and computational operations.
 
-- AI helped explain how `BigInteger` works and how it can be used to handle number conversions involving large integer values.
+-Support in developing the conversion procedures for Binary, Octal, Decimal, and Hexadecimal number systems.
 
-- AI provided guidance in developing the conversion process between Binary, Octal, Decimal, and Hexadecimal, including the proper use of Java methods for different number bases.
+-Guidance in utilizing Java's BigInteger class for number manipulation, base conversion, and fixed-width binary representation.
 
-- AI assisted in understanding and implementing the Two's Complement process, particularly in converting negative decimal values into their corresponding binary representations.
+-Assistance in constructing the Two's Complement procedure for representing negative decimal values in 8-bit and 16-bit binary formats.
 
-- AI helped with applying the mathematical formulas for signed 8-bit and 16-bit integer ranges and implementing the overflow checker.
+-Support in applying signed integer boundary calculations and establishing the conditions for detecting overflow.
 
-- AI was used to improve the code structure by suggesting how to organize the model and driver classes, constructors, private attributes, getters, setters, and computational methods.
+-Guidance in creating input validation procedures to handle incorrect number formats, unsupported bases, empty entries, and invalid bit-width selections.
 
-- AI assisted in developing the parametric sweep logic, including generating values using an array and displaying them in an organized table using `System.out.printf()`.
+-Assistance in developing the parametric sweep feature through array manipulation and iteration to generate and display values surrounding the entered number.
 
-- AI provided suggestions for input validation, handling invalid number formats, and improving how the program responds to incorrect user entries.
+-Support in refining the interaction between Main.java and NumberSystemConverter.java, including input processing and presentation of calculated results.
 
-- AI was also used during debugging to identify possible errors, explain their causes, and suggest ways to correct them.
-
-- AI assisted in improving the readability and organization of the source code, as well as drafting and refining the README documentation.
+-Assistance in examining program behavior, locating logical inconsistencies, and improving the accuracy of conversion and validation operations.
 
 
