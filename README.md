@@ -96,6 +96,4 @@ AI tools were used as assistance during the development of this project for unde
 
 - AI assisted in improving the readability and organization of the source code, as well as drafting and refining the README documentation.
 
-AI was used as a development and learning aid throughout the project. Its suggestions were references for understanding and improving the implementation, while the final program should be reviewed, tested, and understood before submission.
-
 
