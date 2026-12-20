@@ -1,7 +1,6 @@
 # Digital Logic Number System & Two's Complement Converter
 
-**Camille Navarez** 
-**:Individual Final Project**
+**NAVAREZ_FINALPROJECT**
 
 
 
