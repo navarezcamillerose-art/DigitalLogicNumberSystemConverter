@@ -18,14 +18,6 @@ I created this project to apply what I have learned in Java programming and unde
 - Validate user input to avoid invalid values.
 - Generate five nearby values using an array and display them in a formatted table.
 
-## Java Files
-
-The project contains two Java files:
-
-- **Main.java** – Handles the menu, user input, and displays the results using Scanner.
-- **NumberSystemConverter.java** – Contains the calculations, constructors, private attributes, getters, setters, and conversion methods. It does not use Scanner.
-
-Both files work together to perform the conversions and calculations.
 
 ## OOP Concepts Used
 
